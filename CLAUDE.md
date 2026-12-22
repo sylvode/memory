@@ -1,4 +1,4 @@
-# CLAUDE.md — OpenPRX Rust Production Code Standards
+# CLAUDE.md — Sylvode Rust Production Code Standards
 
 This file is loaded by Claude Code on every session. These rules are MANDATORY.
 

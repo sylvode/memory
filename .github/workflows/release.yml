@@ -125,10 +125,10 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
-          name: prx-memory ${{ steps.tag.outputs.tag }}
+          name: Sylvode Memory ${{ steps.tag.outputs.tag }}
           files: artifacts/*
           body: |
-            ## prx-memory MCP Server ${{ steps.tag.outputs.tag }}
+            ## Sylvode Memory MCP Server ${{ steps.tag.outputs.tag }}
 
             | Platform | Architecture | File |
             |----------|-------------|------|

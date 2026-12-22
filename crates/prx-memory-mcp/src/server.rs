@@ -3689,7 +3689,7 @@ fn canonicalize_tag(tag: &str) -> String {
     match trimmed.as_str() {
         "prx-memory" => "project:prx-memory".to_string(),
         "mcp" | "lancedb" | "openai-compatible" | "jina" | "gemini" | "openclaw" | "claude-code" | "codex"
-        | "openprx" => format!("tool:{trimmed}"),
+        | "prx" | "sylvode" => format!("tool:{trimmed}"),
         _ => format!("domain:{trimmed}"),
     }
 }

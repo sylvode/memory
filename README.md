@@ -1,7 +1,7 @@
-# prx-memory
+# Memory (Sylvode Memory)
 
-`prx-memory` is a local-first MCP memory component for coding agents.
-It is designed to work across Codex, Claude Code, OpenClaw, OpenPRX, and other MCP-compatible clients without requiring a centralized memory service.
+**Memory** (`sylvode/memory`) is a local-first MCP memory engine for coding agents.
+It is designed to work across Codex, Claude Code, OpenClaw, PRX, and other MCP-compatible clients without requiring a centralized memory service.
 
 ## What It Provides
 
@@ -13,7 +13,7 @@ It is designed to work across Codex, Claude Code, OpenClaw, OpenPRX, and other M
 
 ## Core Concept
 
-`prx-memory` focuses on **reusable engineering knowledge**, not raw logs.
+**Memory** focuses on **reusable engineering knowledge**, not raw logs.
 The system combines:
 
 1. Governance layer: quality and safety constraints.
@@ -124,8 +124,8 @@ PRX_RERANK_MODEL=rerank-v3.5
 
 ## Links
 
-- [Documentation](https://docs.openprx.dev/en/prx-memory/) — Full documentation (10 languages)
-- [Community](https://community.openprx.dev) — OpenPRX community forum
+- [Documentation](https://docs.sylvode.org/en/memory/) — Full documentation
+- [Community](https://github.com/sylvode/community) — Sylvode community forum
 
 ## Documentation Map
 

@@ -1,7 +1,7 @@
 # Repository Guidelines
 
 ## Project Overview
-- `prx-memory` is a local-first MCP memory component for coding agents.
+- **Memory** (`sylvode/memory`) is a local-first MCP memory component for coding agents.
 - It is designed to run without a centralized memory service and to support multiple MCP clients.
 - Primary goals:
   - durable, searchable memory storage
@@ -31,7 +31,7 @@
   - `docs/ROADMAP.md`
 
 ## Project Structure & Module Organization
-- Root is the `prx-memory` workspace scaffold.
+- Root is the Sylvode Memory workspace scaffold.
 - Planning notes currently live in `need.md` (ignored by Git).
 - Historical planning artifacts are archived under `docs/archive/`.
 - Rust implementation should be added in standard locations:
